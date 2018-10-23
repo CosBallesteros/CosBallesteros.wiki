@@ -6,7 +6,7 @@ Leds:
 2- Orange Led
 2- Yellow Led
 
-1- Buttom
+1- Button
 
 6- Resistences
 
