@@ -7,3 +7,9 @@ Leds:
 2- Yellow Led
 
 1- Buttom
+
+6- Resistences
+
+1- Servo
+
+Several wires
