@@ -3,4 +3,4 @@
 3. [Electric Diagram](https://github.com/CosBallesteros/CosBallesteros/wiki/ELECTRIC-DIAGRAM)
 4. [Flow Diagram](https://github.com/CosBallesteros/CosBallesteros/wiki/FLOW-DIAFRAM)
 5. [Video of how it works](https://github.com/CosBallesteros/CosBallesteros/wiki/VIDEO)
-6. Final reflexion
+6. [Final Reflexion](https://github.com/CosBallesteros/CosBallesteros/wiki/FINAL-REFLEXION)
