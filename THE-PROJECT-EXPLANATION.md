@@ -4,7 +4,7 @@ Picture 1:
 ![](https://github.com/CosBallesteros/CosBallesteros/blob/master/1.jpg)
 
 Picture 2:
-
+![](https://github.com/CosBallesteros/CosBallesteros/blob/master/2.jpg)
 
 
 
